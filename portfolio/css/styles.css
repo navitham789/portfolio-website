@@ -1,0 +1,80 @@
+/* Base Styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+header,
+main,
+footer,
+section,
+article,
+nav {
+    padding: 1rem;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #000;
+}
+
+nav a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid #000;
+    outline-offset: 3px;
+}
+
+/* Skip Link */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+}
+
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+    background: #fff;
+    padding: 0.5rem;
+    border: 2px solid #000;
+}
+
+/* Form Styling */
+form {
+    max-width: 500px;
+}
+
+form div {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+input,
+textarea,
+button {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+}
+
+button {
+    cursor: pointer;
+}
